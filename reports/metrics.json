@@ -1,0 +1,48 @@
+{
+  "model": "logreg",
+  "test_default_0.5": {
+    "roc_auc": 0.841954067529515,
+    "pr_auc": 0.63451609649515,
+    "brier": 0.13801247684668494,
+    "threshold": 0.5,
+    "precision": 0.6571428571428571,
+    "recall": 0.553475935828877,
+    "f1": 0.6008708272859217
+  },
+  "rule_baseline": {
+    "roc_auc": 0.6889612234880776,
+    "pr_auc": 0.4111807023603041,
+    "brier": 0.2512420156139106,
+    "threshold": 0.5,
+    "precision": 0.525,
+    "recall": 0.5614973262032086,
+    "f1": 0.5426356589147286
+  },
+  "test_profit_optimal": {
+    "roc_auc": 0.841954067529515,
+    "pr_auc": 0.63451609649515,
+    "brier": 0.13801247684668494,
+    "threshold": 0.27999999999999997,
+    "precision": 0.5168738898756661,
+    "recall": 0.7780748663101604,
+    "f1": 0.6211312700106724
+  },
+  "campaign": {
+    "optimal_threshold": 0.27999999999999997,
+    "contacted": 563,
+    "contacted_share": 0.39957416607523066,
+    "expected_profit": 33140.399999999994,
+    "profit_contact_everyone": 18975.899999999994,
+    "top20_share_of_churners": 0.5026737967914439,
+    "top10_lift": 2.832214510562445,
+    "assumptions": {
+      "clv_horizon_months": 12,
+      "contact_cost": 60.0,
+      "retention_success_rate": 0.25
+    }
+  },
+  "nbo": {
+    "customers_with_offer": 790,
+    "total_expected_value": 41609.99567899108
+  }
+}
